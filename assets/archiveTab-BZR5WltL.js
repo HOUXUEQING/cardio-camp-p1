@@ -1,0 +1,1 @@
+const t="archiveDefaultTab",s=["med","intervention","summary","bp","glucose","exercise","diet","weight","archive","questionnaire"];function r(e){try{sessionStorage.setItem(t,e)}catch{}}function n(){try{const e=sessionStorage.getItem(t);return e&&sessionStorage.removeItem(t),s.includes(e)?e:""}catch{return""}}export{n as c,r as s};
